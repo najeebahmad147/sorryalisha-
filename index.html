@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Alisha 🌻</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #fffde7 0%, #fff9c4 100%);
+            color: #333;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Sunflower Card Decoration */
+        .sunflower-card {
+            background: rgba(255, 255, 255, 0.9);
+            border: 4px solid #fbc02d;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(251, 192, 45, 0.3);
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+            margin-top: 20px;
+            position: relative;
+        }
+
+        h1 {
+            color: #f57f17;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .sunflower-decor {
+            font-size: 1.8rem;
+            margin: 10px 0;
+        }
+
+        .japanese-sub {
+            color: #d84315;
+            font-weight: bold;
+            font-size: 1.3rem;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            background: #fff8e1;
+            padding: 8px 15px;
+            border-radius: 50px;
+            display: inline-block;
+            border: 2px dashed #ffa000;
+        }
+
+        .sorry-list {
+            background: #fff3e0;
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            border-left: 5px solid #ffb300;
+        }
+
+        .sorry-item {
+            color: #e65100;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin: 6px 0;
+        }
+
+        /* Buttons Section */
+        .button-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .sunflower-btn {
+            background: linear-gradient(45deg, #ffeb3b, #fbc02d);
+            border: 3px solid #f57f17;
+            padding: 14px 24px;
+            font-size: 1rem;
+            font-weight: bold;
+            color: #4e2600;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(245, 127, 23, 0.4);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sunflower-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 20px rgba(245, 127, 23, 0.6);
+            background: linear-gradient(45deg, #ffee58, #fdd835);
+        }
+
+        /* Dynamic Floating Modal Boxes */
+        .modal {
+            display: none;
+            position: fixed;
+            width: 280px;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            z-index: 1000;
+            text-align: center;
+            animation: popup 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes popup {
+            0% { transform: scale(0); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .modal-box-1 {
+            border: 4px solid #ff9800;
+            background: #fff8e1;
+        }
+
+        .modal-box-2 {
+            border: 4px solid #fbc02d;
+            background: #fffde7;
+        }
+
+        .modal-content {
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .close-btn {
+            background: #e53935;
+            color: white;
+            border: none;
+            padding: 6px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Floating Sunflowers Background */
+        .floating-flower {
+            position: absolute;
+            font-size: 2rem;
+            user-select: none;
+            pointer-events: none;
+            animation: float 6s infinite ease-in-out;
+            opacity: 0.7;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(20deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Background Sunflowers -->
+    <div class="floating-flower" style="top: 5%; left: 5%;">🌻</div>
+    <div class="floating-flower" style="top: 15%; right: 8%;">🌻</div>
+    <div class="floating-flower" style="bottom: 10%; left: 10%;">🌻</div>
+    <div class="floating-flower" style="bottom: 15%; right: 5%;">🌻</div>
+
+    <div class="sunflower-card">
+        <div class="sunflower-decor">🌻 🌻 🌻 🌻 🌻</div>
+        <h1>WELCOME TO ALISHA WEBSITE</h1>
+        <div class="sunflower-decor">🌻 🌻 🌻 🌻 🌻</div>
+
+        <div class="japanese-sub">GOMENNASAI KONOCHI ARISA</div>
+
+        <div class="sorry-list">
+            <div class="sorry-item">1. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">2. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">3. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">4. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">5. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">6. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">7. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">8. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">9. SORRY ALISHA 🌻</div>
+            <div class="sorry-item">10. SORRY ALISHA 🌻</div>
+        </div>
+
+        <div class="button-container">
+            <button class="sunflower-btn" onclick="openBox('modal1')">
+                <span>🌻</span> Open Box 1 <span>🌻</span>
+            </button>
+            <button class="sunflower-btn" onclick="openBox('modal2')">
+                <span>🌻</span> Open Box 2 <span>🌻</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Box 1 -->
+    <div id="modal1" class="modal modal-box-1">
+        <div class="modal-content" style="color: #d84315;">SORRY BEWAKOOF 😜</div>
+        <button class="close-btn" onclick="closeBox('modal1')">Close</button>
+    </div>
+
+    <!-- Box 2 (Sunflower Decorated) -->
+    <div id="modal2" class="modal modal-box-2">
+        <div style="font-size: 1.8rem;">🌻 🌻 🌻</div>
+        <div class="modal-content" style="color: #f57f17;">LITTLE KIDDO 🐥</div>
+        <div style="font-size: 1.8rem;">🌻 🌻 🌻</div>
+        <button class="close-btn" onclick="closeBox('modal2')">Close</button>
+    </div>
+
+    <script>
+        function openBox(modalId) {
+            const modal = document.getElementById(modalId);
+            
+            // Generate Random Position on Screen
+            const maxX = window.innerWidth - 300;
+            const maxY = window.innerHeight - 200;
+            
+            const randomX = Math.max(20, Math.floor(Math.random() * maxX));
+            const randomY = Math.max(20, Math.floor(Math.random() * maxY));
+
+            modal.style.left = randomX + 'px';
+            modal.style.top = randomY + 'px';
+            modal.style.display = 'block';
+        }
+
+        function closeBox(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+    </script>
+</body>
+</html>
